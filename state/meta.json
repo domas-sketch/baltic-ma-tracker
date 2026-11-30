@@ -3,20 +3,20 @@
   "baseline_date": "2026-10-18",
   "count": 6135,
   "fail_streak": 0,
-  "last_ok": "2026-11-29"
+  "last_ok": "2026-11-30"
  },
  "LT": {
   "baseline_date": "2026-10-18",
   "count": 11986,
   "fail_streak": 0,
-  "last_ok": "2026-11-29"
+  "last_ok": "2026-11-30"
  },
  "LV": {
   "baseline_date": "2026-10-18",
   "count": 18548,
   "fail_streak": 0,
-  "last_ok": "2026-11-29"
+  "last_ok": "2026-11-30"
  },
  "_last_alert": "2026-11-10",
- "_last_digest": "2026-11-23"
+ "_last_digest": "2026-11-30"
 }
