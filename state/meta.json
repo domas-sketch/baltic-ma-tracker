@@ -2,20 +2,22 @@
  "EE": {
   "baseline_date": "2026-10-18",
   "count": 6135,
-  "fail_streak": 0,
+  "fail_streak": 1,
+  "last_error": "2026-12-01: returned an HTML page instead of the CSV",
+  "last_fail_day": "2026-12-01",
   "last_ok": "2026-11-30"
  },
  "LT": {
   "baseline_date": "2026-10-18",
-  "count": 11986,
+  "count": 11993,
   "fail_streak": 0,
-  "last_ok": "2026-11-30"
+  "last_ok": "2026-12-01"
  },
  "LV": {
   "baseline_date": "2026-10-18",
   "count": 18548,
   "fail_streak": 0,
-  "last_ok": "2026-11-30"
+  "last_ok": "2026-12-01"
  },
  "_last_alert": "2026-11-10",
  "_last_digest": "2026-11-30"
