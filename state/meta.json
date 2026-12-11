@@ -2,10 +2,8 @@
  "EE": {
   "baseline_date": "2026-10-18",
   "count": 6143,
-  "fail_streak": 1,
-  "last_error": "2026-12-11: returned an HTML page instead of the CSV",
-  "last_fail_day": "2026-12-11",
-  "last_ok": "2026-12-10"
+  "fail_streak": 0,
+  "last_ok": "2026-12-11"
  },
  "LT": {
   "baseline_date": "2026-10-18",
