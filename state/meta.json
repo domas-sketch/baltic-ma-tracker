@@ -3,19 +3,19 @@
   "baseline_date": "2026-10-18",
   "count": 6145,
   "fail_streak": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "LT": {
   "baseline_date": "2026-10-18",
   "count": 12047,
   "fail_streak": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "LV": {
   "baseline_date": "2026-10-18",
   "count": 18555,
   "fail_streak": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "_last_alert": "2026-11-10",
  "_last_digest": "2026-12-14"
